@@ -130,7 +130,7 @@ def main():
         proxy(pchain)
 
     if args.query is None and args.doi_file is None and args.doi is None and args.cites is None:
-        print("Error, provide at least one of the following arguments: --query, --file, or --cites")
+        print("Error, provide at least one of the following arguments: --query, --doi-file, --doi, or --cites")
         sys.exit()
 
     if (args.query is not None and args.doi_file is not None) or (args.query is not None and args.doi is not None) or (
@@ -171,7 +171,7 @@ def main():
                     r"Error: Invalid format for --scholar-pages option. Expected: %d or %d-%d, got: " + args.scholar_pages)
                 sys.exit()
         else:
-            print("Error: with --query provide also --scholar-pages")
+            print("Error: with --query or --cites provide also --scholar-pages")
             sys.exit()
     else:
         scholar_pages = 0

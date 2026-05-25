@@ -82,8 +82,8 @@ You can use only one of the arguments in the following groups
 - *\-\-query*, *\-\-doi-file*, and *\-\-doi* 
 - *\-\-max-dwn-year* and *and max-dwn-cites*
 
-One of the arguments *\-\-scholar-pages*, *\-\-query *, and* \-\-file* is mandatory
-The arguments *\-\-scholar-pages* is mandatory when using *\-\-query *
+One of the arguments *\-\-query*, *\-\-doi-file*, *\-\-doi*, or *\-\-cites* is mandatory
+The argument *\-\-scholar-pages* is mandatory when using *\-\-query* or *\-\-cites*
 The argument *\-\-dwn-dir* is mandatory
 
 The argument *\-\-journal-filter*  require the path of a CSV containing a list of journal name paired with a boolean which indicates whether or not to consider that journal (0: don't consider /1: consider) [Example](https://github.com/ferru97/PyPaperBot/blob/master/file_examples/jurnals.csv)
